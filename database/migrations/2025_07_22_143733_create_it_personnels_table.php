@@ -8,19 +8,19 @@ class CreateItPersonnelsTable extends Migration
 {
     public function up()
     {
-    Schema::create('it_personnels', function (Blueprint $table) {
-    $table->id();
-    $table->string('name');
-    $table->string('email')->unique();
-    $table->string('password');
-    $table->timestamps();
-});
-
-
+    Schema::create('it_personnel', function (Blueprint $table) {
+        $table->id();
+        $table->string('name');
+        $table->string('email')->unique();
+        $table->timestamp('email_verified_at')->nullable();
+        $table->string('password');
+        $table->rememberToken();
+        $table->timestamps();
+    });
     }
 
     public function down()
     {
-        Schema::dropIfExists('it_personnel');
+        Schema::dropIfExists('it_personnels');
     }
 }

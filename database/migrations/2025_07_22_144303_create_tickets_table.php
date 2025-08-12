@@ -16,7 +16,7 @@ class CreateTicketsTable extends Migration
     $table->foreignId('production_id')->constrained()->onDelete('cascade');
     $table->foreignId('it_personnel_id')
           ->nullable()
-          ->constrained()
+          ->constrained('users')
           ->onDelete('set null');
     $table->string('component')->nullable();
     $table->text('issue_description');

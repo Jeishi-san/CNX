@@ -22,8 +22,9 @@
 
     <h1>Submit a Hardware Issue Ticket</h1>
 
+    <a href="{{ route('it.register') }}" class="btn btn-success">Register as IT Personnel</a>
     <a href="{{ route('login') }}">
-    <button style="padding: 10px 20px; font-size: 16px; cursor: pointer;">
+    <button type="button" class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700">
         Login
     </button>
 </a>
